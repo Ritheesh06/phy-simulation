@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# MATLAB
+*.asv
+*.m~
+*.mat
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
